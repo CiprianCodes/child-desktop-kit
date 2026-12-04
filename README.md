@@ -45,8 +45,5 @@ Nothing is downloaded or installed. To check whether it's on:
 control that ships with Windows (`mstscax.dll`). It connects to `localhost` with the
 `ConnectToChildSession` setting, so it can only open **your own** child desktop on **this** PC.
 
-## A word of caution
-Running a macro can still break a game's rules, wherever it runs. Use it at your own risk.
-
 ## License
 MIT

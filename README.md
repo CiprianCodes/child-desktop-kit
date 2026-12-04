@@ -21,15 +21,15 @@ It uses a feature built into Windows called a *child session* (the same thing Po
 2. If it shows a sign-in or "Unlock the PC" screen, sign in like you normally do.
    (If it first says the password is wrong, click OK and sign in.)
 3. Inside that window, start your game, macro or app.
-4. Go back to your own work. You can make the window small or put other windows over it.
+4. Go back to your own work. You can minimize the window and leave the PC unattended.
 
 ## Good to know
 - **Keep the window open while things run in it.** Closing it disconnects the child desktop,
   and games running in it can crash when that happens. The window asks before it closes.
 - The child desktop stays **1920x1080** however big the window is. For another size, open
   `2 - Open child desktop.cmd` in Notepad and add ` -Width 1600 -Height 900` at the end of the last line.
-- Setup also turns on a Windows option that lets a minimized Remote Desktop window keep drawing.
-  If something still pauses when the window is minimized, don't minimize it: put other windows over it.
+- You can minimize the window and leave the PC unattended: everything inside keeps running.
+  Just make sure the PC doesn't go to sleep (Settings > System > Power).
 - To end the child desktop: inside the window, **Start > your name > Sign out**.
 
 ## What the setup changes
